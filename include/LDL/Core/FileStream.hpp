@@ -7,21 +7,26 @@
 #define LDL_Core_FileStream_hpp
 
 #include <LDL/std/stddef.hpp>
+#include <LDL/std/stdint.hpp>
+#include <LDL/Core/Result.hpp>
 
 namespace LDL
 {
+	class FileStreamImpl;
+
 	class FileStream
 	{
 	public:
 		enum
 		{
-			OpenModeRead = 1,
-			OpenModeWrite = 2,
+			SizeOf = 32,
+			OpenModeRead   = 1,
+			OpenModeWrite  = 2,
 			OpenModeAppend = 4,
 			OpenModeCreate = 8
 		};
 
-		FileStream();
+		FileStream(Result& result);
 		~FileStream();
 		bool Open(const char* path, size_t mode);
 		void Close();
@@ -33,8 +38,8 @@ namespace LDL
 		size_t Tell() const;
 		size_t Size() const;
 	private:
-		bool   _isOpen;
-		void* _handle;
+		FileStreamImpl* _impl;
+		uint8_t         _memory[SizeOf];
 	};
 }
 
