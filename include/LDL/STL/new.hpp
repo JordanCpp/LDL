@@ -6,6 +6,16 @@
 #ifndef LDL_STL_new_hpp
 #define LDL_STL_new_hpp
 
-#include <new>
+#if (_MSC_VER < 1600 && !__GNUC__)
+    #include <LDL/std/stddef.hpp>
+
+inline void* operator new(size_t bytes, void* ptr)
+{
+    return ptr;
+}
+
+#else
+    #include <new>
+#endif
 
 #endif
