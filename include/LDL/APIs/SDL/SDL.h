@@ -6,4 +6,6 @@
 #ifndef LDL_APIs_SDL_SDL_h
 #define LDL_APIs_SDL_SDL_h
 
+#include <LDL/APIs/SDL/SDL_video.h>
+
 #endif
