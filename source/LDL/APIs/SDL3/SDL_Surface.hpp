@@ -13,11 +13,11 @@ SDL_PixelFormat LDL_PixelFormatToSDL_PixelFormat(size_t pixelFormat);
 
 struct SDL_SurfaceDetail : public SDL_Surface
 {
-private:
-	LDL::Surface _surface;
 public:
 	SDL_SurfaceDetail(int width, int height, SDL_PixelFormat format);
 	LDL::Surface& GetSurface();
+private:
+	LDL::Surface _surface;
 };
 
 #endif

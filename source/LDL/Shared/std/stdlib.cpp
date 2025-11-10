@@ -6,12 +6,14 @@
 #include <LDL/std/stdlib.hpp>
 #include <LDL/Core/MemoryManager.hpp>
 
+using namespace LDL;
+
 void* LDL::LDL_malloc(size_t bytes)
 {
-	return LDL::MemoryManager::Instance().GetMalloc()(bytes);
+	return MemoryManager::Instance().GetMalloc()(bytes);
 }
 
 void LDL::LDL_free(void* ptr)
 {
-	LDL::MemoryManager::Instance().GetFree()(ptr);
+	MemoryManager::Instance().GetFree()(ptr);
 }
