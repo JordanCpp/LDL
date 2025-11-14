@@ -17,6 +17,7 @@ int main(int argc, char* argv[])
     SDL_Surface* image  = NULL;
     bool running        = true;
     SDL_Event event;
+    SDL_Rect rect;
 
     if (!SDL_Init(SDL_INIT_VIDEO))
     {
@@ -50,7 +51,12 @@ int main(int argc, char* argv[])
             }
         }
 
-        SDL_BlitSurface(image, NULL, screen, NULL);
+        rect.x = 55;
+        rect.y = 35;
+        rect.w = image->w;
+        rect.h = image->h;
+
+        SDL_BlitSurface(image, NULL, screen, &rect);
 
         SDL_Flip(screen);
     }
