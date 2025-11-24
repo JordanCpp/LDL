@@ -11,7 +11,7 @@
     #define NULL 0
 #endif
 
-#include <LDL/SDL2/SDL_events.h>
-#include <LDL/SDL2/SDL_video.h>
+#include <LDL/SDL2/events.h>
+#include <LDL/SDL2/video.h>
 
 #endif
