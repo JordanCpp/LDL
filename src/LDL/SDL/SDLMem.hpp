@@ -10,7 +10,6 @@ class SDL_Memory
 {
 public:
 	SDL_Memory();
-private:
 };
 
 #endif
