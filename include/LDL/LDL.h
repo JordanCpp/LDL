@@ -15,6 +15,7 @@ License for more details.
 #ifndef LDL_H
 #define LDL_H
 
+#include <LDL/Context.h>
 #include <LDL/Result.h>
 #include <LDL/Window.h>
 #include <LDL/Library.h>

@@ -18,6 +18,7 @@ License for more details.
 #include <LDL/Result.h>
 #include <LDL/Vec2i.h>
 #include <LDL/Events.h>
+#include <LDL/Context.h>
 
 #ifdef __cplusplus
 extern "C" {
@@ -25,7 +26,7 @@ extern "C" {
 
 typedef struct LDL_Window LDL_Window;
 
-LDL_LIBRARY LDL_Window* LDL_WindowNew(LDL_Result* result, LDL_Vec2i pos, LDL_Vec2i size, const char* title, size_t mode);
+LDL_LIBRARY LDL_Window* LDL_WindowNew(LDL_Result* result, LDL_Context* context, LDL_Vec2i pos, LDL_Vec2i size, const char* title, size_t mode);
 LDL_LIBRARY void LDL_WindowFree(LDL_Window* window);
 
 LDL_LIBRARY bool LDL_WindowIsRunning(LDL_Window* window);
