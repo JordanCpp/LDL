@@ -52,7 +52,7 @@ int main()
 
 	result  = LDL_ResultNew();
 	context = LDL_ContextNew(LDL_ContextOpenGL1);
-	window  = LDL_WindowNew(result, context, LDL_GetVec2i(0, 0), LDL_GetVec2i(800, 600), "", 0);
+	window  = LDL_WindowNew(result, context, LDL_GetVec2i(0, 0), LDL_GetVec2i(800, 600), "LDL - Rectangle red (OpenGL 1.2)", LDL_WindowModeResized);
 
 	if (LDL_ResultIsOk(result))
 	{
@@ -62,14 +62,14 @@ int main()
 		{
 			while (LDL_WindowGetEvent(window, &event))
 			{
-				if (event.Type == LDL_EventIsQuit || LDL_EventIsKeyPressed(&event, LDL_KeyEscape))
+				if (event.u.Type == LDL_EventIsQuit || LDL_EventIsKeyPressed(&event, LDL_KeyEscape))
 				{
 					LDL_WindowStopEvent(window);
 				}
 
-				if (event.Type == LDL_EventIsResize)
+				if (event.u.Type == LDL_EventIsResize)
 				{
-					glViewport(0, 0, (GLsizei)event.Resize.Width, (GLsizei)event.Resize.Height);
+					glViewport(0, 0, (GLsizei)event.u.Resize.Width, (GLsizei)event.u.Resize.Height);
 				}
 			}
 
