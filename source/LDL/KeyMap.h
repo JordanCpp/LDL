@@ -15,6 +15,7 @@ License for more details.
 #ifndef LDL_KeyMap_H
 #define LDL_KeyMap_H
 
+#include <LDL/Enums.h>
 #include <LDL/Types.h>
 
 typedef struct LDL_KeyMap
