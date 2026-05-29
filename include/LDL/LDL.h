@@ -17,9 +17,11 @@ License for more details.
 
 #include <LDL/Context.h>
 #include <LDL/Result.h>
-#include <LDL/Window.h>
+#include <LDL/Render.h>
 #include <LDL/Library.h>
 #include <LDL/Format.h>
 #include <LDL/Ticks.h>
+#include <LDL/BmpLoad.h>
+#include <LDL/Texture.h>
 
 #endif
