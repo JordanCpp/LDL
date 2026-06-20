@@ -22,7 +22,7 @@ int main()
 {
 	Config config;
 	config.Size  = Vec2i(800, 600);
-	config.Title = "Fallout Demo";
+	config.Title = "Fallout Demo WASD input";
 	config.Mode  = Window::Fixed;
 
 	Engine engine(config);
